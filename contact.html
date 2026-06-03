@@ -26,6 +26,57 @@
         <article>
             <!-- articles should always contain a heading tag of some kind-->
             <h3>Think of me as you fall asleep and I will visit you in your dreams</h3>
+            <!-- html forms let ysers enter information into your site-->
+            <!-- forms require two attributes to tell them how to submit: action tells the form where to go (what page) 
+             and method tells the form how to send the information 
+             the post method sends the information in an encrypted package and the get method sends the information unencrypted in the browser --> 
+            <form action="contact.html" method="get">
+                <section>
+                    <!-- to link the lable with the input, use 'for' on the lable matching the 'id' on the input -->
+                    <label for="Name:">Corporeal Form:</label>
+                    <input type="Name:" id="text" name="name">
+
+                    <!-- with input, you can specify different types -->
+                    <label for="email">Psychic Messages:</label>
+                    <input type="email" id="email" name="email">
+                 </section>
+                 <section>
+                    <!-- the sections are block elements, so these form elements will appear on the next line-->
+                    <label for="pass">Secret Incantation:</label>
+                    <input type="password" id="pass" name="pass">
+
+                    <label for="when">Birthdate:</label>
+                    <input type="date" id="when" name="when">
+
+                    <!-- for the number field, you can set a minimum and a maximum-->
+                    <label for="how">How Many?:</label>
+                    <input type="number" id="how" min="10" max="50" name="how">
+                 </section>
+
+                 <section>
+                    <!-- to make a dropdown menu, use the select tag-->
+                     <label for="preferredpastadish">Preferred Pasta Dish?</label>
+                     <select id="preferredpastadish" name="preferredpastadish">
+                        <option value="lasagna">Lasagna</option>
+                        <option value="spaghetti">Spaghetti</option>
+                        <option value="bakedziti">Baked Ziti</option>
+                     </select>
+
+                     <!-- radio buttons operate as a set - check one, and the others uncheck -->
+                      <label for="alittle"></label>
+                      <input type="radio" name="alittle" id="alittle" value="A Little">
+
+                      <label for="alot"></label>
+                      <input type="radio" name="alot" id="alot" value="A Lot">
+
+                     <label for="morethananything"></label>
+                      <input type="radio" name="morethananything" id="morethananything" value=""More Than Anything">
+                 </section>
+                 <section>
+                    <!-- to submit a form, add a submit button. This button will submit everything contained inside of one form tag -->
+                     <input type="submit" value="Submit to Garf" name="submit">
+                 </section>
+             </form>
             <img  src="images/garf6.jpg" alt="Garfield's truest form">
             
         </article>
