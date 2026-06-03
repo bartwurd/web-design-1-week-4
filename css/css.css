@@ -1,0 +1,8 @@
+/* this is a CSS comment */
+
+body{background-color:brown;}
+body{color:orange}
+
+img{
+    /* only style one dimension - width or height - to maintain the image ratio */
+    width:350px;}
